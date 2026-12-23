@@ -118,6 +118,28 @@ html{scroll-behavior:smooth}
 .marquee.top{padding:20px 0;background:rgba(201,164,92,.05)}
 .marquee .track{font-size:30px;gap:72px}
 .marquee .track span{white-space:nowrap}
+
+/* v3 明亮高级版：宣纸白 + 墨色 + 暖金（参考大厂字体站的明亮排版） */
+:root{--bg:#faf7f0;--panel:#ffffff;--panel2:#f4eee1;--line:#e7ddc9;--text:#211c14;--muted:#7a6f5c;--gold:#b8893b;--gold2:#9a7027;--green:#4e7a3a}
+body{background:#faf7f0;background-image:radial-gradient(900px 500px at 12% -5%,rgba(201,164,92,.20),transparent 60%),radial-gradient(820px 480px at 92% 8%,rgba(184,137,59,.13),transparent 60%),radial-gradient(700px 600px at 50% 112%,rgba(201,164,92,.12),transparent 60%);color:var(--text)}
+body::before{opacity:.035}
+header{background:rgba(250,247,240,.82);border-bottom:1px solid var(--line)}
+.hero h1{background:linear-gradient(180deg,#2b2417,#4a3d24 58%,#b8893b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em{background:linear-gradient(120deg,#b8893b,#d9b26a,#9a7027);-webkit-background-clip:text;background-clip:text;color:transparent}
+.previewbar{background:rgba(255,255,255,.78);border-color:rgba(184,137,59,.35);box-shadow:0 24px 60px rgba(120,90,40,.16)}
+.marquee.top{background:rgba(184,137,59,.07)}
+.marquee .track{color:rgba(154,112,39,.75)}
+.card{background:linear-gradient(165deg,#ffffff,#fdfaf3);border-color:#eadfc8;box-shadow:0 10px 30px rgba(120,90,40,.10)}
+.card:hover{border-color:rgba(184,137,59,.6);box-shadow:0 22px 44px rgba(120,90,40,.18)}
+.card:hover .sample{color:#3a2f1a}
+.panel{background:linear-gradient(165deg,#ffffff,#fdfaf3);border-color:#eadfc8;box-shadow:0 8px 26px rgba(120,90,40,.08)}
+.tester{background:linear-gradient(165deg,#ffffff,#fdf6e8);border-color:rgba(184,137,59,.45);box-shadow:0 24px 56px rgba(120,90,40,.16)}
+.tester input{background:#fff;border-color:var(--line);color:var(--text)}
+#testOut{color:#2b2417}
+.stats b{color:var(--gold2)}
+.btn.primary{background:linear-gradient(135deg,#d9b26a,#b8893b);color:#fff}
+code,pre{background:#2b2417;color:#f3ead9}
+input,select{background:#fff;color:var(--text)}
 </style>
 </head>
 <body>
@@ -239,6 +261,10 @@ Text("长风破浪会有时",
       <tr><td>锦国风体（规划）</td><td>国风 / 戏曲 / 品牌</td><td>1500 → 3500</td><td>SIL OFL 1.1</td><td>未启动</td></tr>
     </table>
   </section>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:26px">
+      <figure><img src="specimen-pen.webp" alt="锦钢笔体样张" style="width:100%;border-radius:18px;border:1px solid var(--line)"><figcaption style="text-align:center;margin-top:10px;color:var(--muted)">锦钢笔体 · 日常行楷（样张）</figcaption></figure>
+      <figure><img src="specimen-round.webp" alt="锦圆体样张" style="width:100%;border-radius:18px;border:1px solid var(--line)"><figcaption style="text-align:center;margin-top:10px;color:var(--muted)">锦圆体 · 圆润标题（样张）</figcaption></figure>
+    </div>
   <section class="block" id="author">
     <h2>作者与联系</h2>
     <p class="sub">锦字库由独立 AI 开发者 <b style="color:var(--gold2)">李锦（Jin）</b> 发起与维护。一个人，一支队伍的活：从产品、开发、设计到发行、运营，全部亲手打通。做产品的路上被字体授权坑过，于是决定把坑填平——让每个 AI 开发者都能放心用上好看的字体。</p>
@@ -281,6 +307,8 @@ Text("长风破浪会有时",
 <script>
 const FONTS=[
 {id:"jin",name:"锦手写体",en:"Jin Handwriting",cat:"原创",license:"SIL OFL 1.1",status:"v0.1 可下载",desc:"锦字库第一款原创字体：清瘦行书，512高频字+标题字+英文数字，免费商用。",source:"JinHandwriting.ttf",ff:"'Jin Handwriting',serif"},
+{id:"jinpen",name:"锦钢笔体",en:"Jin Pen",cat:"原创",license:"SIL OFL 1.1（计划）",status:"样张阶段",dev:true,desc:"原创第二款：日常行楷钢笔字，清秀工整，适合正文、手账与信件。",source:"",ff:"'LXGW WenKai',serif"},
+{id:"jinround",name:"锦圆体",en:"Jin Round",cat:"原创",license:"SIL OFL 1.1（计划）",status:"样张阶段",dev:true,desc:"原创第三款：圆润标题体，年轻活泼，适合品牌、文创与活动视觉。",source:"",ff:"'ZCOOL KuaiLe',sans-serif"},
 {id:"wenkai",name:"霞鹜文楷",en:"LXGW WenKai",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"带手写温度的楷体，正文标题都稳，国内开源字体口碑款。",source:"https://github.com/lxgw/LxgwWenKai",ff:"'LXGW WenKai',serif"},
 {id:"smiley",name:"得意黑",en:"Smiley Sans",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"窄斜有劲的标题黑体，海报、封面、短视频大字很出片。",source:"https://github.com/atelier-anchor/smiley-sans",ff:"'Noto Sans SC',sans-serif",style:"font-style:italic;font-weight:900;letter-spacing:.02em"},
 {id:"sans",name:"思源黑体",en:"Noto Sans SC",cat:"正文",license:"SIL OFL 1.1",status:"可下载",desc:"APP与网页正文的安全牌，字重齐全，跨平台一致性最好。",source:"https://github.com/notofonts/noto-cjk",ff:"'Noto Sans SC',sans-serif"},

@@ -23,7 +23,7 @@
 | JetBrains Mono | 代码 · 等宽 | SIL OFL 1.1 | 可下载 |
 | Inter | 英文 · 界面 | SIL OFL 1.1 | 可下载 |
 
-目录数据见 [`data/fonts.json`](data/fonts.json)，预览站见 [`site/index.html`](site/index.html)。
+目录数据见 [`fonts.json`](fonts.json)，在线预览站：https://conveybarn-dot.github.io/jinfonts/
 
 ## 授权一句话
 
