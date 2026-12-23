@@ -149,7 +149,7 @@ input,select{background:#fff;color:var(--text)}
 <body>
 <header><div class="wrap nav">
   <div class="logo">锦<span>字库</span><small>JINFONTS</small></div>
-  <nav><a href="#fonts">字体库</a><a href="#ai">AI开发者</a><a href="#license">授权说明</a><a href="#dev">开发者接入</a><a href="#original">原创字体</a><a href="#author">联系作者</a></nav>
+  <nav><a href="fonts.html">全部字体</a><a href="#ai">AI开发者</a><a href="#license">授权说明</a><a href="#dev">开发者接入</a><a href="#original">原创字体</a><a href="#author">联系作者</a></nav>
 </div></header>
 <div class="marquee top"><div class="track" id="marqueeTrack"></div></div>
 
@@ -174,6 +174,7 @@ input,select{background:#fff;color:var(--text)}
 <main class="wrap">
   <div class="filters" id="filters"></div>
   <div class="grid" id="grid"></div>
+  <div style="text-align:center;margin-top:26px"><a class="btn primary" href="fonts.html" style="padding:12px 34px;font-size:15px;border-radius:999px;display:inline-block;text-decoration:none">查看全部 104 款字体 →</a></div>
 
   <section class="block" id="tester">
     <h2>锦手写体 v0.5 · 在线试字</h2>
@@ -338,7 +339,7 @@ const FONTS=[
 {id:"jin",name:"锦手写体",en:"Jin Handwriting",cat:"原创",license:"SIL OFL 1.1",status:"v0.5 可下载",desc:"锦字库第一款原创字体：清瘦行书，2560高频字+标题字+英文数字，免费商用。",source:"JinHandwriting.ttf",ff:"'Jin Handwriting',serif"},
 {id:"jinpen",name:"锦钢笔体",en:"Jin Pen",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.4 可下载",desc:"原创第二款：日常行楷钢笔字，清秀工整，2048高频字，适合正文、手账与信件。",source:"",ff:"'Jin Pen',serif"},
 {id:"jinround",name:"锦圆体",en:"Jin Round",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.4 可下载",desc:"原创第三款：圆润标题体，年轻活泼，2048高频字，适合品牌、文创与活动视觉。",source:"",ff:"'Jin Round',sans-serif"},
-{id:"jinlishu",name:"锦隶书",en:"Jin LiShu",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.1 可下载",desc:"原创第四款：汉隶气质，扁方舒展、蚕头燕尾，512高频字，国风标题与品牌字。",source:"JinLiShu.ttf",ff:"'Jin LiShu',serif"},
+{id:"jinlishu",name:"锦隶书",en:"Jin LiShu",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.2 可下载",desc:"原创第四款：汉隶气质，扁方舒展、蚕头燕尾，1024高频字，国风标题与品牌字。",source:"JinLiShu.ttf",ff:"'Jin LiShu',serif"},
 {id:"wenkai",name:"霞鹜文楷",en:"LXGW WenKai",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"带手写温度的楷体，正文标题都稳，国内开源字体口碑款。",source:"https://github.com/lxgw/LxgwWenKai",ff:"'LXGW WenKai',serif"},
 {id:"smiley",name:"得意黑",en:"Smiley Sans",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"窄斜有劲的标题黑体，海报、封面、短视频大字很出片。",source:"https://github.com/atelier-anchor/smiley-sans",ff:"'Noto Sans SC',sans-serif",style:"font-style:italic;font-weight:900;letter-spacing:.02em"},
 {id:"sans",name:"思源黑体",en:"Noto Sans SC",cat:"正文",license:"SIL OFL 1.1",status:"可下载",desc:"APP与网页正文的安全牌，字重齐全，跨平台一致性最好。",source:"https://github.com/notofonts/noto-cjk",ff:"'Noto Sans SC',sans-serif"},
@@ -444,14 +445,21 @@ const cats=['全部',...new Set(FONTS.map(f=>f.cat))];
 let curCat='全部';
 cats.forEach(c=>{const b=document.createElement('button');b.textContent=c;if(c==='全部')b.className='on';
  b.onclick=()=>{curCat=c;document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));render()};filters.appendChild(b)});
+let expanded=false;
+function toggleExpand(){expanded=!expanded;render()}
 function render(){
- const text=document.getElementById('previewText').value||'锦字库 JinFonts 123';
+ const raw=document.getElementById('previewText').value;
+ const text=raw||'锦字库 JinFonts 123';
  const size=document.getElementById('previewSize').value;
- grid.innerHTML=FONTS.filter(f=>curCat==='全部'||f.cat===curCat).map(f=>`
+ const list=FONTS.filter(f=>curCat==='全部'||f.cat===curCat);
+ const shown=(curCat==='全部'&&!expanded)?list.slice(0,16):list;
+ const btn=document.getElementById('expandBtn');
+ if(btn){btn.style.display=curCat==='全部'?'':'none';btn.textContent=expanded?'收起，只看精选 ↑':('展开全部 '+list.length+' 款 ↓')}
+ grid.innerHTML=shown.map(f=>{const sample=(f.cat==='英文'||f.cat==='代码')&&(!raw||raw==='长风破浪会有时，直挂云帆济沧海')?'JinFonts AaBbGg 123':text;return `
  <article class="card">
   <div class="top"><div><h3>${f.name}</h3><div class="en">${f.en} · ${f.cat}</div></div>
   <span class="tag ${f.dev?'dev':'ok'}">${f.dev?'开发中':'✓ 免费商用'}</span></div>
-  <div class="sample" style="font-family:${f.ff};font-size:${size}px;${f.style||''}">${text.replace(/</g,'&lt;')}</div>
+  <div class="sample" style="font-family:${f.ff};font-size:${size}px;${f.style||''}">${sample.replace(/</g,'&lt;')}</div>
   <div class="meta">
     <div>授权 <b>${f.license}</b></div>
     <div>状态 <b>${f.status}</b></div>
@@ -461,7 +469,7 @@ function render(){
     ${f.source?`<a class="btn primary" href="${f.source}" target="_blank" rel="noopener">官方下载</a>`:`<button class="btn primary" onclick="toast('锦手写体打样中，敬请期待')">敬请期待</button>`}
     <button class="btn" onclick="copyCss('${f.name}')">复制 CSS</button>
   </div>
- </article>`).join('');
+ </article>`}).join('');
 }
 function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1600)}
 function copyText(id){navigator.clipboard.writeText(document.getElementById(id).innerText).then(()=>toast('已复制'))}
