@@ -6,7 +6,7 @@
 <title>锦字库 JinFonts — 免费商用开源字体库</title>
 <meta name="description" content="为开发者而做的免费商用开源字体库：授权写清、在线预览、一键接入、子集打包。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Serif+SC:wght@400;700;900&family=Ma+Shan+Zheng&family=Zhi+Mang+Xing&family=Long+Cang&family=ZCOOL+KuaiLe&family=ZCOOL+QingKe+HuangYou&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Serif+SC:wght@400;700;900&family=Ma+Shan+Zheng&family=Zhi+Mang+Xing&family=Long+Cang&family=ZCOOL+KuaiLe&family=ZCOOL+QingKe+HuangYou&family=Space+Grotesk:wght@400;700&family=ZCOOL+XiaoWei&family=Liu+Jian+Mao+Cao&family=Roboto:wght@400;700&family=Open+Sans:wght@400;700&family=Lato:wght@400;700&family=Montserrat:wght@400;700;900&family=Poppins:wght@400;600;800&family=Oswald:wght@400;600&family=Raleway:wght@400;700&family=Nunito:wght@400;700;900&family=Work+Sans:wght@400;700&family=DM+Sans:wght@400;700&family=DM+Serif+Display&family=Playfair+Display:wght@400;700;900&family=Merriweather:wght@400;700&family=Lora:wght@400;700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&family=Fira+Code:wght@400;600&family=Source+Code+Pro:wght@400;600&family=Ubuntu:wght@400;700&family=Rubik:wght@400;700&family=Manrope:wght@400;700;800&family=Plus+Jakarta+Sans:wght@400;700;800&family=Outfit:wght@400;700&family=Sora:wght@400;700&family=Archivo:wght@400;700;900&family=Bebas+Neue&family=Anton&family=Pacifico&family=Caveat:wght@400;700&family=Dancing+Script:wght@400;700&family=Permanent+Marker&family=Great+Vibes&family=Lobster&family=Fredoka:wght@400;600&family=Quicksand:wght@400;700&family=Comfortaa:wght@400;700&family=Righteous&family=Alfa+Slab+One&family=Abril+Fatface&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
 <style>
 :root{--bg:#0e0d0b;--panel:#171512;--panel2:#1e1b16;--line:#2c2820;--text:#f3ead9;--muted:#a89a80;--gold:#c9a45c;--gold2:#e6c987;--green:#7fb069}
@@ -162,7 +162,7 @@ input,select{background:#fff;color:var(--text)}
   </div>
 </div>
   <div class="stats">
-    <div><b data-count="14">0</b><span>款免费商用字体</span></div>
+    <div><b data-count="59">0</b><span>款免费商用字体</span></div>
     <div><b data-count="100">0</b><span>% 授权可查</span></div>
     <div><b>8.4KB</b><span>子集打包实测</span></div>
     <div><b>0</b><span>元商用费用</span></div>
@@ -174,8 +174,8 @@ input,select{background:#fff;color:var(--text)}
   <div class="grid" id="grid"></div>
 
   <section class="block" id="tester">
-    <h2>锦手写体 v0.4 · 在线试字</h2>
-    <p class="sub">第一款原创字体已发布：2048 高频字 + 标题常用字 + 英文数字标点，共 2140+ 字符，清瘦行书，SIL OFL 免费商用。输入文字，实时预览：</p>
+    <h2>锦手写体 v0.5 · 在线试字</h2>
+    <p class="sub">第一款原创字体已发布：2560 高频字 + 标题常用字 + 英文数字标点，共 2660+ 字符，清瘦行书，SIL OFL 免费商用。输入文字，实时预览：</p>
     <div class="tester">
       <input id="testIn" value="长风破浪会有时，直挂云帆济沧海" maxlength="60" placeholder="输入你想试的文字…">
       <div id="testOut">长风破浪会有时，直挂云帆济沧海</div>
@@ -199,7 +199,7 @@ input,select{background:#fff;color:var(--text)}
     </div>
   </section>
     <div class="tester" style="margin-top:26px">
-      <h3>锦圆体 v0.2 · 在线试字</h3>
+      <h3>锦圆体 v0.3 · 在线试字</h3>
       <p>圆润标题体，1024 高频字 + 英文数字标点，免费商用。</p>
       <input id="roundIn" value="今天也要开心，好运正在路上" maxlength="30" aria-label="输入试字文字">
       <div id="roundOut" style="font-family:'Jin Round',sans-serif;font-size:clamp(34px,6vw,64px);line-height:1.5;margin:18px 0;word-break:break-all">今天也要开心，好运正在路上</div>
@@ -330,9 +330,9 @@ Text("长风破浪会有时",
 
 <script>
 const FONTS=[
-{id:"jin",name:"锦手写体",en:"Jin Handwriting",cat:"原创",license:"SIL OFL 1.1",status:"v0.4 可下载",desc:"锦字库第一款原创字体：清瘦行书，2048高频字+标题字+英文数字，免费商用。",source:"JinHandwriting.ttf",ff:"'Jin Handwriting',serif"},
+{id:"jin",name:"锦手写体",en:"Jin Handwriting",cat:"原创",license:"SIL OFL 1.1",status:"v0.5 可下载",desc:"锦字库第一款原创字体：清瘦行书，2560高频字+标题字+英文数字，免费商用。",source:"JinHandwriting.ttf",ff:"'Jin Handwriting',serif"},
 {id:"jinpen",name:"锦钢笔体",en:"Jin Pen",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.3 可下载",desc:"原创第二款：日常行楷钢笔字，清秀工整，1536高频字，适合正文、手账与信件。",source:"",ff:"'Jin Pen',serif"},
-{id:"jinround",name:"锦圆体",en:"Jin Round",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.2 可下载",desc:"原创第三款：圆润标题体，年轻活泼，1024高频字，适合品牌、文创与活动视觉。",source:"",ff:"'Jin Round',sans-serif"},
+{id:"jinround",name:"锦圆体",en:"Jin Round",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.3 可下载",desc:"原创第三款：圆润标题体，年轻活泼，1536高频字，适合品牌、文创与活动视觉。",source:"",ff:"'Jin Round',sans-serif"},
 {id:"wenkai",name:"霞鹜文楷",en:"LXGW WenKai",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"带手写温度的楷体，正文标题都稳，国内开源字体口碑款。",source:"https://github.com/lxgw/LxgwWenKai",ff:"'LXGW WenKai',serif"},
 {id:"smiley",name:"得意黑",en:"Smiley Sans",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"窄斜有劲的标题黑体，海报、封面、短视频大字很出片。",source:"https://github.com/atelier-anchor/smiley-sans",ff:"'Noto Sans SC',sans-serif",style:"font-style:italic;font-weight:900;letter-spacing:.02em"},
 {id:"sans",name:"思源黑体",en:"Noto Sans SC",cat:"正文",license:"SIL OFL 1.1",status:"可下载",desc:"APP与网页正文的安全牌，字重齐全，跨平台一致性最好。",source:"https://github.com/notofonts/noto-cjk",ff:"'Noto Sans SC',sans-serif"},
@@ -345,7 +345,49 @@ const FONTS=[
 {id:"longcang",name:"龙藏体",en:"Long Cang",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"清秀手写，日常标题与文艺排版的稳妥选择。",source:"https://fonts.google.com/specimen/Long+Cang",ff:"'Long Cang',serif"},
 {id:"kuaile",name:"站酷快乐体",en:"ZCOOL KuaiLe",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"活泼圆润，年轻化产品与活动海报常用。",source:"https://fonts.google.com/specimen/ZCOOL+KuaiLe",ff:"'Jin Round',sans-serif"},
 {id:"huangyou",name:"站酷庆科黄油体",en:"ZCOOL QingKe HuangYou",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"粗壮有冲击力，大标题与促销视觉很抓眼。",source:"https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou",ff:"'ZCOOL QingKe HuangYou',sans-serif"},
-{id:"spacegrotesk",name:"Space Grotesk",en:"Space Grotesk",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"科技感英文标题，AI 产品落地页的热门搭配。",source:"https://fonts.google.com/specimen/Space+Grotesk",ff:"'Space Grotesk',sans-serif"}
+{id:"spacegrotesk",name:"Space Grotesk",en:"Space Grotesk",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"科技感英文标题，AI 产品落地页的热门搭配。",source:"https://fonts.google.com/specimen/Space+Grotesk",ff:"'Space Grotesk',sans-serif"},
+{id:"xiaowei",name:"站酷小薇体",en:"ZCOOL XiaoWei",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"清秀的宋黑混搭标题体，文艺产品与海报常用。",source:"https://fonts.google.com/specimen/ZCOOL+XiaoWei",ff:"'ZCOOL XiaoWei',serif"},
+{id:"liujian",name:"刘建毛草",en:"Liu Jian Mao Cao",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"草书笔意洒脱，题字与国风封面出片。",source:"https://fonts.google.com/specimen/Liu+Jian+Mao+Cao",ff:"'Liu Jian Mao Cao',serif"},
+{id:"roboto",name:"Roboto",en:"Roboto",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"安卓系统字体，英文正文与界面都稳。",source:"https://fonts.google.com/specimen/Roboto",ff:"'Roboto',sans-serif"},
+{id:"opensans",name:"Open Sans",en:"Open Sans",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"经典人文无衬线，长文阅读友好。",source:"https://fonts.google.com/specimen/Open+Sans",ff:"'Open Sans',sans-serif"},
+{id:"lato",name:"Lato",en:"Lato",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"温暖专业的无衬线，企业站常用。",source:"https://fonts.google.com/specimen/Lato",ff:"'Lato',sans-serif"},
+{id:"montserrat",name:"Montserrat",en:"Montserrat",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"几何感标题体，品牌与海报热门。",source:"https://fonts.google.com/specimen/Montserrat",ff:"'Montserrat',sans-serif"},
+{id:"poppins",name:"Poppins",en:"Poppins",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"圆润几何体，年轻化产品界面热门。",source:"https://fonts.google.com/specimen/Poppins",ff:"'Poppins',sans-serif"},
+{id:"oswald",name:"Oswald",en:"Oswald",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"窄体大标题，力量感强。",source:"https://fonts.google.com/specimen/Oswald",ff:"'Oswald',sans-serif"},
+{id:"raleway",name:"Raleway",en:"Raleway",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"优雅细线标题体，时尚品牌感。",source:"https://fonts.google.com/specimen/Raleway",ff:"'Raleway',sans-serif"},
+{id:"nunito",name:"Nunito",en:"Nunito",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"圆角无衬线，亲和力拉满。",source:"https://fonts.google.com/specimen/Nunito",ff:"'Nunito',sans-serif"},
+{id:"worksans",name:"Work Sans",en:"Work Sans",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"为屏幕优化的无衬线，界面正文稳。",source:"https://fonts.google.com/specimen/Work+Sans",ff:"'Work Sans',sans-serif"},
+{id:"dmsans",name:"DM Sans",en:"DM Sans",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"低对比几何体，现代产品界面热门。",source:"https://fonts.google.com/specimen/DM+Sans",ff:"'DM Sans',sans-serif"},
+{id:"dmserif",name:"DM Serif Display",en:"DM Serif Display",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"高对比衬线标题，编辑感强。",source:"https://fonts.google.com/specimen/DM+Serif+Display",ff:"'DM Serif Display',serif"},
+{id:"playfair",name:"Playfair Display",en:"Playfair Display",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"时尚杂志衬线，标题高级感代表。",source:"https://fonts.google.com/specimen/Playfair+Display",ff:"'Playfair Display',serif"},
+{id:"merriweather",name:"Merriweather",en:"Merriweather",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"为屏幕长文而生的衬线，阅读舒服。",source:"https://fonts.google.com/specimen/Merriweather",ff:"'Merriweather',serif"},
+{id:"lora",name:"Lora",en:"Lora",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"优雅衬线正文，博客与出版常用。",source:"https://fonts.google.com/specimen/Lora",ff:"'Lora',serif"},
+{id:"plexsans",name:"IBM Plex Sans",en:"IBM Plex Sans",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"科技企业感无衬线，专业可信。",source:"https://fonts.google.com/specimen/IBM+Plex+Sans",ff:"'IBM Plex Sans',sans-serif"},
+{id:"plexmono",name:"IBM Plex Mono",en:"IBM Plex Mono",cat:"代码",license:"SIL OFL 1.1",status:"可下载",desc:"等宽代码体，终端与文档都清晰。",source:"https://fonts.google.com/specimen/IBM+Plex+Mono",ff:"'IBM Plex Mono',monospace"},
+{id:"firacode",name:"Fira Code",en:"Fira Code",cat:"代码",license:"SIL OFL 1.1",status:"可下载",desc:"带连字的程序员等宽体。",source:"https://fonts.google.com/specimen/Fira+Code",ff:"'Fira Code',monospace"},
+{id:"sourcecode",name:"Source Code Pro",en:"Source Code Pro",cat:"代码",license:"SIL OFL 1.1",status:"可下载",desc:"Adobe 开源等宽体，代码阅读经典。",source:"https://fonts.google.com/specimen/Source+Code+Pro",ff:"'Source Code Pro',monospace"},
+{id:"ubuntu",name:"Ubuntu",en:"Ubuntu",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"圆润有个性的无衬线。",source:"https://fonts.google.com/specimen/Ubuntu",ff:"'Ubuntu',sans-serif"},
+{id:"rubik",name:"Rubik",en:"Rubik",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"微圆角无衬线，界面友好。",source:"https://fonts.google.com/specimen/Rubik",ff:"'Rubik',sans-serif"},
+{id:"manrope",name:"Manrope",en:"Manrope",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"现代几何体，SaaS 界面热门。",source:"https://fonts.google.com/specimen/Manrope",ff:"'Manrope',sans-serif"},
+{id:"jakarta",name:"Plus Jakarta Sans",en:"Plus Jakarta Sans",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"当代感无衬线，产品界面新宠。",source:"https://fonts.google.com/specimen/Plus+Jakarta+Sans",ff:"'Plus Jakarta Sans',sans-serif"},
+{id:"outfit",name:"Outfit",en:"Outfit",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"几何无衬线，品牌与界面都干净。",source:"https://fonts.google.com/specimen/Outfit",ff:"'Outfit',sans-serif"},
+{id:"sora",name:"Sora",en:"Sora",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"科技感无衬线，AI 产品常用。",source:"https://fonts.google.com/specimen/Sora",ff:"'Sora',sans-serif"},
+{id:"archivo",name:"Archivo",en:"Archivo",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"粗壮有力的标题无衬线。",source:"https://fonts.google.com/specimen/Archivo",ff:"'Archivo',sans-serif"},
+{id:"bebas",name:"Bebas Neue",en:"Bebas Neue",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"窄高大标题，海报冲击力强。",source:"https://fonts.google.com/specimen/Bebas+Neue",ff:"'Bebas Neue',sans-serif"},
+{id:"anton",name:"Anton",en:"Anton",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"超粗标题体，促销与封面抓眼。",source:"https://fonts.google.com/specimen/Anton",ff:"'Anton',sans-serif"},
+{id:"pacifico",name:"Pacifico",en:"Pacifico",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"复古手写招牌体，活泼醒目。",source:"https://fonts.google.com/specimen/Pacifico",ff:"'Pacifico',cursive"},
+{id:"caveat",name:"Caveat",en:"Caveat",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"手写笔记体，批注与手账感。",source:"https://fonts.google.com/specimen/Caveat",ff:"'Caveat',cursive"},
+{id:"dancing",name:"Dancing Script",en:"Dancing Script",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"跳跃的手写体，浪漫轻盈。",source:"https://fonts.google.com/specimen/Dancing+Script",ff:"'Dancing Script',cursive"},
+{id:"marker",name:"Permanent Marker",en:"Permanent Marker",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"马克笔涂鸦体，街头感强。",source:"https://fonts.google.com/specimen/Permanent+Marker",ff:"'Permanent Marker',cursive"},
+{id:"greatvibes",name:"Great Vibes",en:"Great Vibes",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"华丽花体字，婚礼与高端品牌。",source:"https://fonts.google.com/specimen/Great+Vibes",ff:"'Great Vibes',cursive"},
+{id:"lobster",name:"Lobster",en:"Lobster",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"复古招牌手写体，辨识度极高。",source:"https://fonts.google.com/specimen/Lobster",ff:"'Lobster',cursive"},
+{id:"fredoka",name:"Fredoka",en:"Fredoka",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"圆润粗体，儿童与游戏产品常用。",source:"https://fonts.google.com/specimen/Fredoka",ff:"'Fredoka',sans-serif"},
+{id:"quicksand",name:"Quicksand",en:"Quicksand",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"几何圆角体，轻盈现代。",source:"https://fonts.google.com/specimen/Quicksand",ff:"'Quicksand',sans-serif"},
+{id:"comfortaa",name:"Comfortaa",en:"Comfortaa",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"全圆角几何体，品牌感强。",source:"https://fonts.google.com/specimen/Comfortaa",ff:"'Comfortaa',sans-serif"},
+{id:"righteous",name:"Righteous",en:"Righteous",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"复古未来感标题体。",source:"https://fonts.google.com/specimen/Righteous",ff:"'Righteous',sans-serif"},
+{id:"alfaslab",name:"Alfa Slab One",en:"Alfa Slab One",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"超粗衬线标题，力量感拉满。",source:"https://fonts.google.com/specimen/Alfa+Slab+One",ff:"'Alfa Slab One',serif"},
+{id:"abril",name:"Abril Fatface",en:"Abril Fatface",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"时尚高对比标题衬线。",source:"https://fonts.google.com/specimen/Abril+Fatface",ff:"'Abril Fatface',serif"},
+{id:"cinzel",name:"Cinzel",en:"Cinzel",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"罗马碑刻感大写标题，高级庄重。",source:"https://fonts.google.com/specimen/Cinzel",ff:"'Cinzel',serif"}
 ];
 const grid=document.getElementById('grid'),filters=document.getElementById('filters');
 const cats=['全部',...new Set(FONTS.map(f=>f.cat))];
