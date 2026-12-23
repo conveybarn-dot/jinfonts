@@ -8,7 +8,7 @@
 
 开发者做 APP / 网站 / 海报时最怕两件事：字体不能商用、授权条款看不懂。锦字库只收录授权清晰、可免费商用的字体（以 SIL OFL 1.1 为主），每款给出授权卡与官方下载直达，并提供网页 CSS、Android Compose 接入代码和字体子集瘦身工具。
 
-实测：霞鹜文楷全字库 25MB，只打包 APP 用到的几十个字后 **8.4KB**（见 `demo-subset.woff2`）。
+实测：霞鹜文楷全字库 25MB，只打包 APP 用到的几十个字后 **8.4KB**（见 `fonts/demo-subset.woff2`）。
 
 ## 收录字体（v0.1）
 
@@ -23,7 +23,7 @@
 | JetBrains Mono | 代码 · 等宽 | SIL OFL 1.1 | 可下载 |
 | Inter | 英文 · 界面 | SIL OFL 1.1 | 可下载 |
 
-目录数据见 [`fonts.json`](fonts.json)，预览站见 [`index.html`](index.html)。
+目录数据见 [`data/fonts.json`](data/fonts.json)，预览站见 [`site/index.html`](site/index.html)。
 
 ## 授权一句话
 
@@ -45,3 +45,13 @@ pyftsubset LXGWWenKai-Regular.ttf --text="你的APP文案" --flavor=woff2 --outp
 ---
 
 *JinFonts is a free-for-commercial-use open font library for developers: clear licenses (mainly SIL OFL 1.1), live preview, copy-paste integration code, and font subsetting tools. Original typefaces by Jin are in development, starting with a handwritten display font.*
+
+## 作者与联系
+
+锦字库由独立 AI 开发者 **李锦（Jin）** 发起与维护：AI 音乐创作与发行、小游戏开发与海外发行、内容生产工具、开源项目。
+
+字体需求、定制合作、AI 产品交流，欢迎扫码加微信（备注「锦字库」）。如果这个项目帮到了你，也欢迎请作者喝杯咖啡，支持会变成下一款原创字体。
+
+<img src="wechat-qr.png" alt="作者微信二维码" width="240">
+
+也可以通过 Star、Fork、提 Issue 支持这个项目。
