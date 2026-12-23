@@ -178,7 +178,7 @@ input,select{background:#fff;color:var(--text)}
 
   <section class="block" id="tester">
     <h2>锦手写体 v0.6 · 在线试字</h2>
-    <p class="sub">第一款原创字体已发布：3072 高频字 + 标题常用字 + 英文数字标点，共 3030 字符，清瘦行书，SIL OFL 免费商用。输入文字，实时预览：</p>
+    <p class="sub">第一款原创字体已发布：覆盖 3030 字符（3072 高频字范围 + 标题常用字 + 英文数字标点，错字扣下宁缺毋滥），清瘦行书，SIL OFL 免费商用。输入文字，实时预览：</p>
     <div class="tester">
       <input id="testIn" value="长风破浪会有时，直挂云帆济沧海" maxlength="60" placeholder="输入你想试的文字…">
       <div id="testOut">长风破浪会有时，直挂云帆济沧海</div>
@@ -186,7 +186,7 @@ input,select{background:#fff;color:var(--text)}
         <a class="btn primary" href="JinHandwriting.ttf" download>⬇ 下载 TTF</a>
         <a class="btn" href="JinHandwriting.woff2" download>⬇ 下载 WOFF2 网页版</a>
       </div>
-      <p style="text-align:center;font-size:13px;margin-top:16px">v0.2 持续扩字中，目标 3500 常用字 · 缺字欢迎提 Issue</p>
+      <p style="text-align:center;font-size:13px;margin-top:16px">v0.6 持续扩字中，目标 3500 常用字 · 缺字欢迎提 Issue</p>
     </div>
   </section>
 
@@ -203,7 +203,7 @@ input,select{background:#fff;color:var(--text)}
   </section>
     <div class="tester" style="margin-top:26px">
       <h3>锦圆体 v0.4 · 在线试字</h3>
-      <p>圆润标题体，1024 高频字 + 英文数字标点，免费商用。</p>
+      <p>圆润标题体，2048 高频字 + 英文数字标点，免费商用。</p>
       <input id="roundIn" value="今天也要开心，好运正在路上" maxlength="30" aria-label="输入试字文字">
       <div id="roundOut" style="font-family:'Jin Round',sans-serif;font-size:clamp(34px,6vw,64px);line-height:1.5;margin:18px 0;word-break:break-all">今天也要开心，好运正在路上</div>
       <div style="display:flex;gap:12px;flex-wrap:wrap">
@@ -242,7 +242,7 @@ input,select{background:#fff;color:var(--text)}
       <div class="panel"><h4>网页 · CSS</h4>
 <pre id="cssCode">@font-face {
   font-family: "LXGW WenKai";
-  src: url("fonts/LXGWWenKai.woff2") format("woff2");
+  src: url("https://cdn.jsdelivr.net/npm/cn-font-split/dist/LXGWWenKai-Regular/result.css");
   font-display: swap;
 }
 body { font-family: "LXGW WenKai", serif; }</pre>
@@ -277,13 +277,16 @@ Text("长风破浪会有时",
 
   <section class="block" id="original">
     <h2>原创字体计划</h2>
-    <p class="sub">锦字库不只做索引，也做自己的字。第一款「锦手写体」正在打样：清瘦行书手写体（线条清瘦、竖画修长、字间疏朗），先覆盖 1000–1500 个高频字与数字英文标点，逐字校对笔画，质量过关再扩到 3500 字。后续规划硬朗标题体、国风体、圆润体，一款一款来，不凑数。</p>
+    <p class="sub">锦字库不只做索引，也做自己的字。四款原创已上线可下载：锦手写体（清瘦行书，3072 字）、锦钢笔体（日常行楷，2048 字）、锦圆体（圆润标题，2048 字）、锦隶书（汉隶气质，1024 字），全部 SIL OFL 免费商用，逐字校对、错字扣下宁缺毋滥，持续扩向 3500 常用字。后续规划锦黑体、锦国风体等中华传统风格，一款一款来，不凑数。</p>
     <img src="glyphs-001.webp" alt="锦手写体第一批64字字形稿" style="width:100%;max-width:760px;display:block;margin:0 auto 18px;border:1px solid var(--line);border-radius:18px">
     <p class="sub" style="text-align:center">第一批 64 字字形稿（《兰亭集序》选字）· 逐字校对 63/64 通过，「稽」字重做中</p>
     <img src="specimen.webp" alt="锦手写体风格样张" style="width:100%;max-width:760px;display:block;margin:0 auto 34px;border:1px solid var(--line);border-radius:18px">
     <table>
       <tr><th>字体</th><th>定位</th><th>字量规划</th><th>授权</th><th>状态</th></tr>
-      <tr><td>锦手写体</td><td>标题 / 海报 / 封面</td><td>1500 → 3500</td><td>SIL OFL 1.1</td><td>样张阶段</td></tr>
+      <tr><td>锦手写体</td><td>标题 / 海报 / 封面</td><td>3072 → 3500</td><td>SIL OFL 1.1</td><td>v0.6 已发布</td></tr>
+      <tr><td>锦钢笔体</td><td>日记 / 信件 / 正文</td><td>2048 → 3500</td><td>SIL OFL 1.1</td><td>v0.4 已发布</td></tr>
+      <tr><td>锦圆体</td><td>标题 / 海报</td><td>2048 → 3500</td><td>SIL OFL 1.1</td><td>v0.4 已发布</td></tr>
+      <tr><td>锦隶书</td><td>国风 / 品牌</td><td>1024 → 3500</td><td>SIL OFL 1.1</td><td>v0.2 已发布</td></tr>
       <tr><td>锦黑体（规划）</td><td>界面 / 标题</td><td>3500</td><td>SIL OFL 1.1</td><td>未启动</td></tr>
       <tr><td>锦国风体（规划）</td><td>国风 / 戏曲 / 品牌</td><td>1500 → 3500</td><td>SIL OFL 1.1</td><td>未启动</td></tr>
     </table>
