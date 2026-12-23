@@ -46,9 +46,9 @@ pyftsubset LXGWWenKai-Regular.ttf --text="你的APP文案" --flavor=woff2 --outp
 
 *JinFonts is a free-for-commercial-use open font library for developers: clear licenses (mainly SIL OFL 1.1), live preview, copy-paste integration code, and font subsetting tools. Original typefaces by Jin are in development, starting with a handwritten display font.*
 
-## 锦手写体 v0.1 已发布
+## 锦手写体 v0.2 已发布
 
-第一款原创字体「锦手写体」清瘦行书：512 高频字 + 标题常用字 + 英文数字标点，660+ 字符，SIL OFL 免费商用。
+第一款原创字体「锦手写体」清瘦行书：1024 高频字 + 标题常用字 + 英文数字标点，1160+ 字符，SIL OFL 免费商用。
 
 - 下载：[JinHandwriting.ttf](JinHandwriting.ttf) · [JinHandwriting.woff2](JinHandwriting.woff2)
 - 在线试字：https://conveybarn-dot.github.io/jinfonts/#tester
