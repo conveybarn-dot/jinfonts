@@ -6,7 +6,7 @@
 <title>锦字库 JinFonts — 免费商用开源字体库</title>
 <meta name="description" content="为开发者而做的免费商用开源字体库：授权写清、在线预览、一键接入、子集打包。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Serif+SC:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Serif+SC:wght@400;700;900&family=Ma+Shan+Zheng&family=Zhi+Mang+Xing&family=Long+Cang&family=ZCOOL+KuaiLe&family=ZCOOL+QingKe+HuangYou&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
 <style>
 :root{--bg:#0e0d0b;--panel:#171512;--panel2:#1e1b16;--line:#2c2820;--text:#f3ead9;--muted:#a89a80;--gold:#c9a45c;--gold2:#e6c987;--green:#7fb069}
@@ -71,28 +71,88 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--muted);f
 .toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--gold);color:#171310;padding:11px 24px;border-radius:999px;font-weight:700;font-size:14px;transition:transform .25s;z-index:50}
 .toast.show{transform:translateX(-50%) translateY(0)}
 @media(max-width:640px){.nav nav{display:none}.sample{font-size:28px}}
+
+/* v2 premium */
+body{background:#0b0a09;background-image:radial-gradient(900px 500px at 15% -5%,rgba(201,164,92,.16),transparent 60%),radial-gradient(800px 480px at 90% 10%,rgba(127,90,40,.12),transparent 60%),radial-gradient(700px 600px at 50% 110%,rgba(201,164,92,.08),transparent 60%);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");z-index:1}
+header{background:rgba(11,10,9,.72);backdrop-filter:blur(16px) saturate(1.4)}
+.hero{padding:110px 0 64px;background:none;position:relative}
+.hero h1{font-size:clamp(44px,7vw,76px);letter-spacing:.02em;background:linear-gradient(180deg,#fff8ea,#e9d9b8 55%,#c9a45c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em{background:linear-gradient(120deg,#e6c987,#fff3d6,#c9a45c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .kicker{animation:fadeUp .9s ease both}
+.hero h1{animation:fadeUp .9s .12s ease both}
+.hero p{animation:fadeUp .9s .24s ease both;font-size:17px}
+.badges{animation:fadeUp .9s .36s ease both}
+.previewbar{animation:fadeUp .9s .48s ease both;background:rgba(30,27,22,.66);backdrop-filter:blur(14px);border-color:rgba(201,164,92,.28);box-shadow:0 24px 60px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.06)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marquee .track{display:flex;gap:56px;width:max-content;animation:scroll 36s linear infinite;font-family:'Ma Shan Zheng',serif;font-size:22px;color:rgba(230,201,135,.55);white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.card{background:linear-gradient(165deg,rgba(255,255,255,.045),rgba(255,255,255,.012));backdrop-filter:blur(10px);border-color:rgba(201,164,92,.16);box-shadow:0 10px 34px rgba(0,0,0,.32);position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at var(--mx,50%) var(--my,0%),rgba(201,164,92,.14),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card:hover{border-color:rgba(201,164,92,.55);transform:translateY(-5px);box-shadow:0 22px 48px rgba(0,0,0,.45)}
+.card{transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .35s}
+.sample{transition:color .3s}
+.card:hover .sample{color:#fff3d6}
+.filters button{transition:all .25s}
+.filters button:hover{border-color:var(--gold);color:var(--gold2);transform:translateY(-1px)}
+.btn{transition:all .25s}
+.btn.primary{background:linear-gradient(135deg,#e6c987,#c9a45c)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(201,164,92,.25)}
+.panel{background:linear-gradient(165deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border-color:rgba(201,164,92,.16)}
+section.block h2{font-size:34px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.stats{display:flex;gap:44px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.stats div{text-align:center}
+.stats b{display:block;font-family:'Inter',sans-serif;font-size:34px;color:var(--gold2)}
+.stats span{font-size:13px;color:var(--muted);letter-spacing:.12em}
+::selection{background:rgba(201,164,92,.4)}
+html{scroll-behavior:smooth}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
   <div class="logo">锦<span>字库</span><small>JINFONTS</small></div>
-  <nav><a href="#fonts">字体库</a><a href="#license">授权说明</a><a href="#dev">开发者接入</a><a href="#original">原创字体</a></nav>
+  <nav><a href="#fonts">字体库</a><a href="#ai">AI开发者</a><a href="#license">授权说明</a><a href="#dev">开发者接入</a><a href="#original">原创字体</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap">
   <div class="kicker">Open Fonts · Free for Commercial Use</div>
   <h1>字体随便用，<em>不用怕律师函</em></h1>
-  <p>为开发者而做的免费商用开源字体库。每款字体授权写清、来源可查，在线预览、一键接入，APP 打包还能子集瘦身。</p>
+  <p>为 AI 开发者而做的免费商用开源字体库。做 AI 产品、独立开发、智能体应用，迟早要选字体——这里每款授权写清、来源可查，在线预览、一键接入，APP 打包还能子集瘦身。</p>
   <div class="badges"><span><b>✓</b> 免费商用</span><span><b>✓</b> 授权原文可查</span><span><b>✓</b> 无需署名（OFL）</span><span><b>✓</b> 可嵌入 APP / 网页</span></div>
   <div class="previewbar">
     <input type="text" id="previewText" value="长风破浪会有时，直挂云帆济沧海" maxlength="40" placeholder="输入文字，实时预览所有字体">
     <label>字号 <input type="range" id="previewSize" min="20" max="56" value="34"></label>
   </div>
+</div>
+  <div class="stats">
+    <div><b data-count="14">0</b><span>款免费商用字体</span></div>
+    <div><b data-count="100">0</b><span>% 授权可查</span></div>
+    <div><b>8.4KB</b><span>子集打包实测</span></div>
+    <div><b>0</b><span>元商用费用</span></div>
+  </div>
 </div></div>
+<div class="marquee"><div class="track" id="marqueeTrack"></div></div>
 
 <main class="wrap">
   <div class="filters" id="filters"></div>
   <div class="grid" id="grid"></div>
+
+  <section class="block" id="ai">
+    <h2>给 AI 开发者的字体方案</h2>
+    <p class="sub">AI 产品拼到最后拼体验，字体是第一眼。按场景选，不用一家家查授权：</p>
+    <div class="cols">
+      <div class="panel"><h4>🤖 AI 产品落地页</h4><p>英文标题 Space Grotesk / Inter，中文标题得意黑或锦手写体，正文思源黑体。科技感与中文美感兼得。</p></div>
+      <div class="panel"><h4>💬 聊天与智能体界面</h4><p>正文思源黑体保可读，代码 Maple Mono / JetBrains Mono，数字对齐不跳动。</p></div>
+      <div class="panel"><h4>🎨 AI 海报与封面生成</h4><p>锦手写体、马善政体、志莽行书做大字标题，生成图直接带高级感，商用无忧。</p></div>
+      <div class="panel"><h4>🎬 短视频字幕</h4><p>得意黑、站酷快乐体大字醒目；子集打包后嵌入渲染管线，体积小、速度快。</p></div>
+      <div class="panel"><h4>📱 独立开发 APP</h4><p>子集瘦身把 25MB 压到 KB 级，安装包不臃肿，审核与分发都轻松。</p></div>
+      <div class="panel"><h4>📈 持续丰富</h4><p>字体库按月扩充：原创字体一款一款打磨，收录只加授权清晰的好字体。Star 仓库，第一时间拿到新字体。</p></div>
+    </div>
+  </section>
 
   <section class="block" id="license">
     <h2>授权说明，一眼看懂</h2>
@@ -172,7 +232,13 @@ const FONTS=[
 {id:"serif",name:"思源宋体",en:"Noto Serif SC",cat:"正文",license:"SIL OFL 1.1",status:"可下载",desc:"正式、出版感的宋体，长文阅读与品牌排版都压得住。",source:"https://github.com/notofonts/noto-cjk",ff:"'Noto Serif SC',serif"},
 {id:"maple",name:"Maple Mono",en:"Maple Mono",cat:"代码",license:"SIL OFL 1.1",status:"可下载",desc:"圆润的等宽代码字体，中文注释对齐友好。",source:"https://github.com/subframe7536/maple-font",ff:"'JetBrains Mono',monospace"},
 {id:"jbmono",name:"JetBrains Mono",en:"JetBrains Mono",cat:"代码",license:"SIL OFL 1.1",status:"可下载",desc:"代码阅读优化的等宽字体，英文数字辨识度极高。",source:"https://github.com/JetBrains/JetBrainsMono",ff:"'JetBrains Mono',monospace"},
-{id:"inter",name:"Inter",en:"Inter",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"界面英文数字的事实标准，和思源黑体搭配最稳。",source:"https://github.com/rsms/inter",ff:"'Inter',sans-serif"}
+{id:"inter",name:"Inter",en:"Inter",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"界面英文数字的事实标准，和思源黑体搭配最稳。",source:"https://github.com/rsms/inter",ff:"'Inter',sans-serif"},
+{id:"mashanzheng",name:"马善政体",en:"Ma Shan Zheng",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"毛笔手写感强，标题与国风场景出片。",source:"https://fonts.google.com/specimen/Ma+Shan+Zheng",ff:"'Ma Shan Zheng',serif"},
+{id:"zhimangxing",name:"志莽行书",en:"Zhi Mang Xing",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"行书连带自然，诗词、题字、封面都合适。",source:"https://fonts.google.com/specimen/Zhi+Mang+Xing",ff:"'Zhi Mang Xing',serif"},
+{id:"longcang",name:"龙藏体",en:"Long Cang",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"清秀手写，日常标题与文艺排版的稳妥选择。",source:"https://fonts.google.com/specimen/Long+Cang",ff:"'Long Cang',serif"},
+{id:"kuaile",name:"站酷快乐体",en:"ZCOOL KuaiLe",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"活泼圆润，年轻化产品与活动海报常用。",source:"https://fonts.google.com/specimen/ZCOOL+KuaiLe",ff:"'ZCOOL KuaiLe',sans-serif"},
+{id:"huangyou",name:"站酷庆科黄油体",en:"ZCOOL QingKe HuangYou",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"粗壮有冲击力，大标题与促销视觉很抓眼。",source:"https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou",ff:"'ZCOOL QingKe HuangYou',sans-serif"},
+{id:"spacegrotesk",name:"Space Grotesk",en:"Space Grotesk",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"科技感英文标题，AI 产品落地页的热门搭配。",source:"https://fonts.google.com/specimen/Space+Grotesk",ff:"'Space Grotesk',sans-serif"}
 ];
 const grid=document.getElementById('grid'),filters=document.getElementById('filters');
 const cats=['全部',...new Set(FONTS.map(f=>f.cat))];
@@ -213,7 +279,27 @@ pyftsubset LXGWWenKai-Regular.ttf \\
 document.getElementById('previewText').addEventListener('input',render);
 document.getElementById('previewSize').addEventListener('input',render);
 document.getElementById('subsetText').addEventListener('input',subset);
+
+// marquee
+const poems=['长风破浪会有时','直挂云帆济沧海','莫听穿林打叶声','何妨吟啸且徐行','天生我材必有用','千金散尽还复来','山重水复疑无路','柳暗花明又一村'];
+document.getElementById('marqueeTrack').innerHTML=[...poems,...poems].map(t=>`<span>${t}</span>`).join('');
+// count up
+document.querySelectorAll('[data-count]').forEach(el=>{
+ const target=+el.dataset.count;let n=0;const step=Math.max(1,Math.round(target/40));
+ const timer=setInterval(()=>{n+=step;if(n>=target){n=target;clearInterval(timer)}el.textContent=n},28);
+});
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('section.block,.card').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+// card glow follows mouse
+document.addEventListener('mousemove',e=>{
+ const card=e.target.closest('.card');if(!card)return;
+ const r=card.getBoundingClientRect();
+ card.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+ card.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
+});
 render();subset();
+document.querySelectorAll(".card").forEach(el=>{el.classList.add("reveal");io.observe(el)});
 </script>
 </body>
 </html>

@@ -1,1 +1,169 @@
-{"fonts":[{"category":"原创 · 手写标题","commercial":true,"desc":"锦字库第一款原创字体：手写标题体，先做1000–1500个高频字+数字英文标点，定位标题、海报、封面与APP大字。","en":"Jin Handwriting","id":"jin-handwriting","license":"SIL OFL 1.1（计划）","name":"锦手写体","previewFont":"'LXGW WenKai', serif","source":"","status":"开发中 · 样张阶段"},{"category":"手写 · 楷体","commercial":true,"desc":"带手写温度的楷体，正文标题都稳，国内开源字体里的口碑款。","en":"LXGW WenKai","id":"lxgw-wenkai","license":"SIL OFL 1.1","name":"霞鹜文楷","previewFont":"'LXGW WenKai', serif","source":"https://github.com/lxgw/LxgwWenKai","status":"可下载"},{"category":"标题 · 黑体","commercial":true,"desc":"窄斜有劲的标题黑体，海报、封面、短视频大字很出片。","en":"Smiley Sans","id":"smiley-sans","license":"SIL OFL 1.1","name":"得意黑","previewFont":"'Smiley Sans', sans-serif","source":"https://github.com/atelier-anchor/smiley-sans","status":"可下载"},{"category":"正文 · 黑体","commercial":true,"desc":"APP与网页正文的安全牌，字重齐全，跨平台一致性最好。","en":"Noto Sans SC","id":"noto-sans-sc","license":"SIL OFL 1.1","name":"思源黑体","previewFont":"'Noto Sans SC', sans-serif","source":"https://github.com/notofonts/noto-cjk","status":"可下载"},{"category":"正文 · 宋体","commercial":true,"desc":"正式、出版感的宋体，长文阅读与品牌排版都压得住。","en":"Noto Serif SC","id":"noto-serif-sc","license":"SIL OFL 1.1","name":"思源宋体","previewFont":"'Noto Serif SC', serif","source":"https://github.com/notofonts/noto-cjk","status":"可下载"},{"category":"代码 · 等宽","commercial":true,"desc":"圆润的等宽代码字体，中文注释对齐友好，开发者圈人气款。","en":"Maple Mono","id":"maple-mono","license":"SIL OFL 1.1","name":"Maple Mono","previewFont":"'Maple Mono', monospace","source":"https://github.com/subframe7536/maple-font","status":"可下载"},{"category":"代码 · 等宽","commercial":true,"desc":"代码阅读优化的等宽字体，英文数字辨识度极高。","en":"JetBrains Mono","id":"jetbrains-mono","license":"SIL OFL 1.1","name":"JetBrains Mono","previewFont":"'JetBrains Mono', monospace","source":"https://github.com/JetBrains/JetBrainsMono","status":"可下载"},{"category":"英文 · 界面","commercial":true,"desc":"界面英文数字的事实标准，和思源黑体搭配最稳。","en":"Inter","id":"inter","license":"SIL OFL 1.1","name":"Inter","previewFont":"'Inter', sans-serif","source":"https://github.com/rsms/inter","status":"可下载"}],"note":"只收录授权清晰、可免费商用的字体。每款以官方仓库授权文件为准，本目录为索引与解读，不替代授权原文。","updated":"2026-12-23"}
+{
+  "fonts": [
+    {
+      "category": "原创 · 手写标题",
+      "commercial": true,
+      "desc": "锦字库第一款原创字体：手写标题体，先做1000–1500个高频字+数字英文标点，定位标题、海报、封面与APP大字。",
+      "en": "Jin Handwriting",
+      "id": "jin-handwriting",
+      "license": "SIL OFL 1.1（计划）",
+      "name": "锦手写体",
+      "previewFont": "'LXGW WenKai', serif",
+      "source": "",
+      "status": "开发中 · 样张阶段"
+    },
+    {
+      "category": "手写 · 楷体",
+      "commercial": true,
+      "desc": "带手写温度的楷体，正文标题都稳，国内开源字体里的口碑款。",
+      "en": "LXGW WenKai",
+      "id": "lxgw-wenkai",
+      "license": "SIL OFL 1.1",
+      "name": "霞鹜文楷",
+      "previewFont": "'LXGW WenKai', serif",
+      "source": "https://github.com/lxgw/LxgwWenKai",
+      "status": "可下载"
+    },
+    {
+      "category": "标题 · 黑体",
+      "commercial": true,
+      "desc": "窄斜有劲的标题黑体，海报、封面、短视频大字很出片。",
+      "en": "Smiley Sans",
+      "id": "smiley-sans",
+      "license": "SIL OFL 1.1",
+      "name": "得意黑",
+      "previewFont": "'Smiley Sans', sans-serif",
+      "source": "https://github.com/atelier-anchor/smiley-sans",
+      "status": "可下载"
+    },
+    {
+      "category": "正文 · 黑体",
+      "commercial": true,
+      "desc": "APP与网页正文的安全牌，字重齐全，跨平台一致性最好。",
+      "en": "Noto Sans SC",
+      "id": "noto-sans-sc",
+      "license": "SIL OFL 1.1",
+      "name": "思源黑体",
+      "previewFont": "'Noto Sans SC', sans-serif",
+      "source": "https://github.com/notofonts/noto-cjk",
+      "status": "可下载"
+    },
+    {
+      "category": "正文 · 宋体",
+      "commercial": true,
+      "desc": "正式、出版感的宋体，长文阅读与品牌排版都压得住。",
+      "en": "Noto Serif SC",
+      "id": "noto-serif-sc",
+      "license": "SIL OFL 1.1",
+      "name": "思源宋体",
+      "previewFont": "'Noto Serif SC', serif",
+      "source": "https://github.com/notofonts/noto-cjk",
+      "status": "可下载"
+    },
+    {
+      "category": "代码 · 等宽",
+      "commercial": true,
+      "desc": "圆润的等宽代码字体，中文注释对齐友好，开发者圈人气款。",
+      "en": "Maple Mono",
+      "id": "maple-mono",
+      "license": "SIL OFL 1.1",
+      "name": "Maple Mono",
+      "previewFont": "'Maple Mono', monospace",
+      "source": "https://github.com/subframe7536/maple-font",
+      "status": "可下载"
+    },
+    {
+      "category": "代码 · 等宽",
+      "commercial": true,
+      "desc": "代码阅读优化的等宽字体，英文数字辨识度极高。",
+      "en": "JetBrains Mono",
+      "id": "jetbrains-mono",
+      "license": "SIL OFL 1.1",
+      "name": "JetBrains Mono",
+      "previewFont": "'JetBrains Mono', monospace",
+      "source": "https://github.com/JetBrains/JetBrainsMono",
+      "status": "可下载"
+    },
+    {
+      "category": "英文 · 界面",
+      "commercial": true,
+      "desc": "界面英文数字的事实标准，和思源黑体搭配最稳。",
+      "en": "Inter",
+      "id": "inter",
+      "license": "SIL OFL 1.1",
+      "name": "Inter",
+      "previewFont": "'Inter', sans-serif",
+      "source": "https://github.com/rsms/inter",
+      "status": "可下载"
+    },
+    {
+      "id": "ma-shan-zheng",
+      "name": "马善政体",
+      "en": "Ma Shan Zheng",
+      "category": "手写 · 毛笔",
+      "license": "SIL OFL 1.1",
+      "commercial": true,
+      "status": "可下载",
+      "desc": "",
+      "source": "https://fonts.google.com/specimen/Ma+Shan+Zheng"
+    },
+    {
+      "id": "zhi-mang-xing",
+      "name": "志莽行书",
+      "en": "Zhi Mang Xing",
+      "category": "手写 · 行书",
+      "license": "SIL OFL 1.1",
+      "commercial": true,
+      "status": "可下载",
+      "desc": "",
+      "source": "https://fonts.google.com/specimen/Zhi+Mang+Xing"
+    },
+    {
+      "id": "long-cang",
+      "name": "龙藏体",
+      "en": "Long Cang",
+      "category": "手写 · 清秀",
+      "license": "SIL OFL 1.1",
+      "commercial": true,
+      "status": "可下载",
+      "desc": "",
+      "source": "https://fonts.google.com/specimen/Long+Cang"
+    },
+    {
+      "id": "zcool-kuaile",
+      "name": "站酷快乐体",
+      "en": "ZCOOL KuaiLe",
+      "category": "标题 · 活泼",
+      "license": "SIL OFL 1.1",
+      "commercial": true,
+      "status": "可下载",
+      "desc": "",
+      "source": "https://fonts.google.com/specimen/ZCOOL+KuaiLe"
+    },
+    {
+      "id": "zcool-huangyou",
+      "name": "站酷庆科黄油体",
+      "en": "ZCOOL QingKe HuangYou",
+      "category": "标题 · 粗壮",
+      "license": "SIL OFL 1.1",
+      "commercial": true,
+      "status": "可下载",
+      "desc": "",
+      "source": "https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou"
+    },
+    {
+      "id": "space-grotesk",
+      "name": "Space Grotesk",
+      "en": "Space Grotesk",
+      "category": "英文 · 科技",
+      "license": "SIL OFL 1.1",
+      "commercial": true,
+      "status": "可下载",
+      "desc": "",
+      "source": "https://fonts.google.com/specimen/Space+Grotesk"
+    }
+  ],
+  "note": "只收录授权清晰、可免费商用的字体。每款以官方仓库授权文件为准，本目录为索引与解读，不替代授权原文。",
+  "updated": "2026-12-23",
+  "audience": "AI开发者 / 独立开发者 / 智能体应用"
+}
