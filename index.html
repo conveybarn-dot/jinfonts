@@ -114,6 +114,7 @@ html{scroll-behavior:smooth}
 @font-face{font-family:'Jin Handwriting';src:url('JinHandwriting.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'Jin Pen';src:url('JinPen.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'Jin Round';src:url('JinRound.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'Jin LiShu';src:url('JinLiShu.woff2') format('woff2');font-display:swap}
 .tester{background:linear-gradient(165deg,rgba(255,255,255,.05),rgba(255,255,255,.01));border:1px solid rgba(201,164,92,.35);border-radius:22px;padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
 .tester input{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:14px 18px;font-size:16px;outline:none}
 .tester input:focus{border-color:var(--gold)}
@@ -163,7 +164,7 @@ input,select{background:#fff;color:var(--text)}
   </div>
 </div>
   <div class="stats">
-    <div><b data-count="103">0</b><span>款免费商用字体</span></div>
+    <div><b data-count="104">0</b><span>款免费商用字体</span></div>
     <div><b data-count="100">0</b><span>% 授权可查</span></div>
     <div><b>8.4KB</b><span>子集打包实测</span></div>
     <div><b>0</b><span>元商用费用</span></div>
@@ -337,6 +338,7 @@ const FONTS=[
 {id:"jin",name:"锦手写体",en:"Jin Handwriting",cat:"原创",license:"SIL OFL 1.1",status:"v0.5 可下载",desc:"锦字库第一款原创字体：清瘦行书，2560高频字+标题字+英文数字，免费商用。",source:"JinHandwriting.ttf",ff:"'Jin Handwriting',serif"},
 {id:"jinpen",name:"锦钢笔体",en:"Jin Pen",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.3 可下载",desc:"原创第二款：日常行楷钢笔字，清秀工整，1536高频字，适合正文、手账与信件。",source:"",ff:"'Jin Pen',serif"},
 {id:"jinround",name:"锦圆体",en:"Jin Round",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.3 可下载",desc:"原创第三款：圆润标题体，年轻活泼，1536高频字，适合品牌、文创与活动视觉。",source:"",ff:"'Jin Round',sans-serif"},
+{id:"jinlishu",name:"锦隶书",en:"Jin LiShu",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.1 可下载",desc:"原创第四款：汉隶气质，扁方舒展、蚕头燕尾，512高频字，国风标题与品牌字。",source:"JinLiShu.ttf",ff:"'Jin LiShu',serif"},
 {id:"wenkai",name:"霞鹜文楷",en:"LXGW WenKai",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"带手写温度的楷体，正文标题都稳，国内开源字体口碑款。",source:"https://github.com/lxgw/LxgwWenKai",ff:"'LXGW WenKai',serif"},
 {id:"smiley",name:"得意黑",en:"Smiley Sans",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"窄斜有劲的标题黑体，海报、封面、短视频大字很出片。",source:"https://github.com/atelier-anchor/smiley-sans",ff:"'Noto Sans SC',sans-serif",style:"font-style:italic;font-weight:900;letter-spacing:.02em"},
 {id:"sans",name:"思源黑体",en:"Noto Sans SC",cat:"正文",license:"SIL OFL 1.1",status:"可下载",desc:"APP与网页正文的安全牌，字重齐全，跨平台一致性最好。",source:"https://github.com/notofonts/noto-cjk",ff:"'Noto Sans SC',sans-serif"},
