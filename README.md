@@ -46,11 +46,20 @@ pyftsubset LXGWWenKai-Regular.ttf --text="你的APP文案" --flavor=woff2 --outp
 
 *JinFonts is a free-for-commercial-use open font library for developers: clear licenses (mainly SIL OFL 1.1), live preview, copy-paste integration code, and font subsetting tools. Original typefaces by Jin are in development, starting with a handwritten display font.*
 
+## 锦手写体 v0.1 已发布
+
+第一款原创字体「锦手写体」清瘦行书：512 高频字 + 标题常用字 + 英文数字标点，660+ 字符，SIL OFL 免费商用。
+
+- 下载：[JinHandwriting.ttf](JinHandwriting.ttf) · [JinHandwriting.woff2](JinHandwriting.woff2)
+- 在线试字：https://conveybarn-dot.github.io/jinfonts/#tester
+
+![锦手写体样张](poster-v01.png)
+
 ## 作者与联系
 
-锦字库由独立 AI 开发者 **李锦（Jin）** 发起与维护：AI 音乐创作与发行、小游戏开发与海外发行、内容生产工具、开源项目。
+锦字库由独立 AI 开发者 **李锦（Jin）** 发起与维护。业务版图：独立开发 APP（《写给》APP 海内外各大应用商店上架运营）、小游戏开发与海内外双线发行、AI 产品与内容生产工具、AI 音乐创作发行与定制（网易云/汽水音乐认证音乐人）、开源字体、海外发行与增长。
 
-字体需求、定制合作、AI 产品交流，欢迎扫码加微信（备注「锦字库」）。如果这个项目帮到了你，也欢迎请作者喝杯咖啡，支持会变成下一款原创字体。
+字体定制、产品合作、发行交流、AI 落地咨询，欢迎扫码加微信（备注「锦字库」优先通过）。如果这个项目帮到了你，也欢迎请作者喝杯咖啡，支持会变成下一款原创字体。
 
 <img src="wechat-qr.png" alt="作者微信二维码" width="240">
 
