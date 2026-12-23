@@ -112,6 +112,7 @@ section.block h2{font-size:34px}
 html{scroll-behavior:smooth}
 @font-face{font-family:'Jin Handwriting';src:url('JinHandwriting.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'Jin Pen';src:url('JinPen.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'Jin Round';src:url('JinRound.woff2') format('woff2');font-display:swap}
 .tester{background:linear-gradient(165deg,rgba(255,255,255,.05),rgba(255,255,255,.01));border:1px solid rgba(201,164,92,.35);border-radius:22px;padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
 .tester input{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:14px 18px;font-size:16px;outline:none}
 .tester input:focus{border-color:var(--gold)}
@@ -194,6 +195,17 @@ input,select{background:#fff;color:var(--text)}
       <div style="display:flex;gap:12px;flex-wrap:wrap">
         <a class="btn primary" href="JinPen.ttf" download>下载 TTF</a>
         <a class="btn" href="JinPen.woff2" download>下载 WOFF2 网页版</a>
+      </div>
+    </div>
+  </section>
+    <div class="tester" style="margin-top:26px">
+      <h3>锦圆体 v0.1 · 在线试字</h3>
+      <p>圆润标题体，512 高频字 + 英文数字标点，免费商用。</p>
+      <input id="roundIn" value="今天也要开心，好运正在路上" maxlength="30" aria-label="输入试字文字">
+      <div id="roundOut" style="font-family:'Jin Round',sans-serif;font-size:clamp(34px,6vw,64px);line-height:1.5;margin:18px 0;word-break:break-all">今天也要开心，好运正在路上</div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn primary" href="JinRound.ttf" download>下载 TTF</a>
+        <a class="btn" href="JinRound.woff2" download>下载 WOFF2 网页版</a>
       </div>
     </div>
   </section>
@@ -320,7 +332,7 @@ Text("长风破浪会有时",
 const FONTS=[
 {id:"jin",name:"锦手写体",en:"Jin Handwriting",cat:"原创",license:"SIL OFL 1.1",status:"v0.2 可下载",desc:"锦字库第一款原创字体：清瘦行书，1024高频字+标题字+英文数字，免费商用。",source:"JinHandwriting.ttf",ff:"'Jin Handwriting',serif"},
 {id:"jinpen",name:"锦钢笔体",en:"Jin Pen",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.1 可下载",desc:"原创第二款：日常行楷钢笔字，清秀工整，512高频字，适合正文、手账与信件。",source:"",ff:"'Jin Pen',serif"},
-{id:"jinround",name:"锦圆体",en:"Jin Round",cat:"原创",license:"SIL OFL 1.1（计划）",status:"样张阶段",dev:true,desc:"原创第三款：圆润标题体，年轻活泼，适合品牌、文创与活动视觉。",source:"",ff:"'ZCOOL KuaiLe',sans-serif"},
+{id:"jinround",name:"锦圆体",en:"Jin Round",cat:"原创",license:"SIL OFL 1.1（计划）",status:"v0.1 可下载",desc:"原创第三款：圆润标题体，年轻活泼，512高频字，适合品牌、文创与活动视觉。",source:"",ff:"'Jin Round',sans-serif"},
 {id:"wenkai",name:"霞鹜文楷",en:"LXGW WenKai",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"带手写温度的楷体，正文标题都稳，国内开源字体口碑款。",source:"https://github.com/lxgw/LxgwWenKai",ff:"'LXGW WenKai',serif"},
 {id:"smiley",name:"得意黑",en:"Smiley Sans",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"窄斜有劲的标题黑体，海报、封面、短视频大字很出片。",source:"https://github.com/atelier-anchor/smiley-sans",ff:"'Noto Sans SC',sans-serif",style:"font-style:italic;font-weight:900;letter-spacing:.02em"},
 {id:"sans",name:"思源黑体",en:"Noto Sans SC",cat:"正文",license:"SIL OFL 1.1",status:"可下载",desc:"APP与网页正文的安全牌，字重齐全，跨平台一致性最好。",source:"https://github.com/notofonts/noto-cjk",ff:"'Noto Sans SC',sans-serif"},
@@ -331,7 +343,7 @@ const FONTS=[
 {id:"mashanzheng",name:"马善政体",en:"Ma Shan Zheng",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"毛笔手写感强，标题与国风场景出片。",source:"https://fonts.google.com/specimen/Ma+Shan+Zheng",ff:"'Ma Shan Zheng',serif"},
 {id:"zhimangxing",name:"志莽行书",en:"Zhi Mang Xing",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"行书连带自然，诗词、题字、封面都合适。",source:"https://fonts.google.com/specimen/Zhi+Mang+Xing",ff:"'Zhi Mang Xing',serif"},
 {id:"longcang",name:"龙藏体",en:"Long Cang",cat:"手写",license:"SIL OFL 1.1",status:"可下载",desc:"清秀手写，日常标题与文艺排版的稳妥选择。",source:"https://fonts.google.com/specimen/Long+Cang",ff:"'Long Cang',serif"},
-{id:"kuaile",name:"站酷快乐体",en:"ZCOOL KuaiLe",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"活泼圆润，年轻化产品与活动海报常用。",source:"https://fonts.google.com/specimen/ZCOOL+KuaiLe",ff:"'ZCOOL KuaiLe',sans-serif"},
+{id:"kuaile",name:"站酷快乐体",en:"ZCOOL KuaiLe",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"活泼圆润，年轻化产品与活动海报常用。",source:"https://fonts.google.com/specimen/ZCOOL+KuaiLe",ff:"'Jin Round',sans-serif"},
 {id:"huangyou",name:"站酷庆科黄油体",en:"ZCOOL QingKe HuangYou",cat:"标题",license:"SIL OFL 1.1",status:"可下载",desc:"粗壮有冲击力，大标题与促销视觉很抓眼。",source:"https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou",ff:"'ZCOOL QingKe HuangYou',sans-serif"},
 {id:"spacegrotesk",name:"Space Grotesk",en:"Space Grotesk",cat:"英文",license:"SIL OFL 1.1",status:"可下载",desc:"科技感英文标题，AI 产品落地页的热门搭配。",source:"https://fonts.google.com/specimen/Space+Grotesk",ff:"'Space Grotesk',sans-serif"}
 ];
