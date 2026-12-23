@@ -110,6 +110,14 @@ section.block h2{font-size:34px}
 .stats span{font-size:13px;color:var(--muted);letter-spacing:.12em}
 ::selection{background:rgba(201,164,92,.4)}
 html{scroll-behavior:smooth}
+@font-face{font-family:'Jin Handwriting';src:url('JinHandwriting.woff2') format('woff2');font-display:swap}
+.tester{background:linear-gradient(165deg,rgba(255,255,255,.05),rgba(255,255,255,.01));border:1px solid rgba(201,164,92,.35);border-radius:22px;padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.tester input{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:14px 18px;font-size:16px;outline:none}
+.tester input:focus{border-color:var(--gold)}
+#testOut{font-family:'Jin Handwriting',serif;font-size:72px;line-height:1.35;text-align:center;padding:38px 10px 18px;color:#fff3d6;word-break:break-all;min-height:150px}
+.marquee.top{padding:20px 0;background:rgba(201,164,92,.05)}
+.marquee .track{font-size:30px;gap:72px}
+.marquee .track span{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -117,6 +125,7 @@ html{scroll-behavior:smooth}
   <div class="logo">锦<span>字库</span><small>JINFONTS</small></div>
   <nav><a href="#fonts">字体库</a><a href="#ai">AI开发者</a><a href="#license">授权说明</a><a href="#dev">开发者接入</a><a href="#original">原创字体</a><a href="#author">联系作者</a></nav>
 </div></header>
+<div class="marquee top"><div class="track" id="marqueeTrack"></div></div>
 
 <div class="hero"><div class="wrap">
   <div class="kicker">Open Fonts · Free for Commercial Use</div>
@@ -135,7 +144,6 @@ html{scroll-behavior:smooth}
     <div><b>0</b><span>元商用费用</span></div>
   </div>
 </div></div>
-<div class="marquee"><div class="track" id="marqueeTrack"></div></div>
 
 <main class="wrap">
   <div class="filters" id="filters"></div>
@@ -219,24 +227,31 @@ Text("长风破浪会有时",
   </section>
   <section class="block" id="author">
     <h2>作者与联系</h2>
-    <p class="sub">锦字库由独立 AI 开发者 <b style="color:var(--gold2)">李锦（Jin）</b> 发起与维护。长期深耕 AI 产品与独立开发：AI 音乐创作与发行、小游戏开发与海外发行、内容生产工具、开源项目。做产品的路上被字体授权坑过，于是决定把坑填平——让每个 AI 开发者都能放心用上好看的字体。</p>
+    <p class="sub">锦字库由独立 AI 开发者 <b style="color:var(--gold2)">李锦（Jin）</b> 发起与维护。一个人，一支队伍的活：从产品、开发、设计到发行、运营，全部亲手打通。做产品的路上被字体授权坑过，于是决定把坑填平——让每个 AI 开发者都能放心用上好看的字体。</p>
     <div class="cols">
       <div class="panel" style="text-align:center">
         <h4>💬 联系作者</h4>
-        <p>字体需求、定制合作、AI 产品交流，欢迎扫码加微信，备注「锦字库」优先通过。</p>
+        <p>字体定制、产品合作、发行交流、AI 落地咨询，欢迎扫码加微信，备注「锦字库」优先通过。聊得来的，都是朋友。</p>
         <img src="wechat-qr.png" alt="作者微信二维码" style="width:220px;max-width:80%;border-radius:14px;margin:18px auto 6px;display:block;background:#fff;padding:8px">
         <p style="font-size:12px">微信扫一扫 · 李锦</p>
       </div>
       <div class="panel">
-        <h4>☕ 支持这个项目</h4>
-        <p>锦字库完全免费、开源、商用无忧。如果它帮你省了字体授权的钱、或让你的产品更好看，欢迎扫码请作者喝杯咖啡——你的支持会变成下一款原创字体。</p>
-        <p style="margin-top:14px">也可以这样支持：</p>
-        <p>⭐ 给仓库点一个 Star<br>🔀 Fork 并分享给需要的开发者<br>🐛 提 Issue 反馈你想要的字体<br>✍️ 参与原创字体的校对与共创</p>
-        <p style="margin-top:14px">每一份支持，都记在更新日志里。</p>
+        <h4>🚀 作者的业务版图</h4>
+        <p>📱 <b>独立开发 APP</b>：《写给》APP 已在海内外各大应用商店上架，持续运营迭代，积累了真实用户<br>
+        🎮 <b>小游戏开发与发行</b>：自研小游戏国内平台与海外平台双线发行，熟悉审核、变现与增长全流程<br>
+        🤖 <b>AI 产品与工具</b>：AI 内容生产工具、自动化运营系统，把重复劳动交给机器<br>
+        🎵 <b>AI 音乐</b>：原创歌曲创作、发行与商业定制，网易云/汽水音乐认证音乐人<br>
+        🔤 <b>开源字体</b>：锦字库——免费商用字体库与原创字体，服务全体 AI 开发者<br>
+        🌍 <b>海外发行与增长</b>：海外平台上架、搜索收录、社群运营，一条龙实操经验</p>
       </div>
       <div class="panel">
-        <h4>🧭 作者在做的事</h4>
-        <p>🎵 AI 音乐：原创歌曲创作、发行与定制<br>🎮 小游戏：开发与海外平台发行<br>🛠️ AI 工具：内容生产、自动化运营工具<br>🔤 锦字库：免费商用字体与原创字体<br><br>独立开发者的路不好走，互相搭把手。需要字体、需要歌、需要工具，都可以聊。</p>
+        <h4>🤝 可以找我聊什么</h4>
+        <p>✍️ 字体定制：品牌字、标题字、专属字形<br>
+        📦 产品合作：APP / 小游戏联运与发行<br>
+        🎧 音乐定制：品牌歌、生日歌、活动歌<br>
+        🧭 AI 落地：独立开发者如何用 AI 一人成军<br>
+        ☕ 支持项目：锦字库完全免费开源，如果帮你省了授权费，欢迎扫码请作者喝杯咖啡，支持会变成下一款原创字体<br><br>
+        ⭐ Star 仓库 · 🔀 分享给需要的开发者 · 🐛 提 Issue 说你想要的字体</p>
       </div>
     </div>
   </section>
@@ -308,7 +323,8 @@ document.getElementById('subsetText').addEventListener('input',subset);
 
 // marquee
 const poems=['长风破浪会有时','直挂云帆济沧海','莫听穿林打叶声','何妨吟啸且徐行','天生我材必有用','千金散尽还复来','山重水复疑无路','柳暗花明又一村'];
-document.getElementById('marqueeTrack').innerHTML=[...poems,...poems].map(t=>`<span>${t}</span>`).join('');
+const marqueeFonts=["'Jin Handwriting',serif","'Ma Shan Zheng',serif","'Zhi Mang Xing',serif","'Long Cang',serif","'LXGW WenKai',serif","'Smiley Sans',sans-serif"];
+document.getElementById('marqueeTrack').innerHTML=[...poems,...poems].map((t,i)=>`<span style="font-family:${marqueeFonts[i%marqueeFonts.length]}">${t}</span>`).join('');
 // count up
 document.querySelectorAll('[data-count]').forEach(el=>{
  const target=+el.dataset.count;let n=0;const step=Math.max(1,Math.round(target/40));
@@ -325,6 +341,7 @@ document.addEventListener('mousemove',e=>{
  card.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
 });
 render();subset();
+const ti=document.getElementById('testIn'),to=document.getElementById('testOut');ti.addEventListener('input',()=>{to.textContent=ti.value||'锦手写体'});
 document.querySelectorAll(".card").forEach(el=>{el.classList.add("reveal");io.observe(el)});
 </script>
 </body>
